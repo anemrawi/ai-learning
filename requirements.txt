@@ -1,0 +1,4 @@
+echo pandas > requirements.txt
+echo numpy >> requirements.txt
+echo requests >> requirements.txt
+echo jupyterlab >> requirements.txt
